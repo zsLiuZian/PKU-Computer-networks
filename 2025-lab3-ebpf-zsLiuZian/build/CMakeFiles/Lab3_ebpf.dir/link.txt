@@ -1,0 +1,1 @@
+/usr/bin/g++ CMakeFiles/Lab3_ebpf.dir/test_utils/src/test.cpp.o -o Lab3_ebpf  lib/libgtest.a lib/libgtest_main.a -lpthread lib/libgtest.a 

@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.5)
+project(Hello)
+add_library(myprint myprint.cpp)
+add_executable(hello hello.cpp)
+target_link_libraries(hello myprint)

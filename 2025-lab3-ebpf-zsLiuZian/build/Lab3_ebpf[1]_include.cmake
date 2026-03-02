@@ -1,0 +1,5 @@
+if(EXISTS "/home/ubuntu/2025-lab3-ebpf-zsLiuZian/build/Lab3_ebpf[1]_tests.cmake")
+  include("/home/ubuntu/2025-lab3-ebpf-zsLiuZian/build/Lab3_ebpf[1]_tests.cmake")
+else()
+  add_test(Lab3_ebpf_NOT_BUILT Lab3_ebpf_NOT_BUILT)
+endif()

@@ -1,0 +1,1 @@
+/usr/bin/g++ CMakeFiles/lab3_server_udp.dir/test_utils/src/server_udp.cpp.o -o lab3_server_udp 
